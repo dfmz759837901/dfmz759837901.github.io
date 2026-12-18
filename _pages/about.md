@@ -25,6 +25,11 @@ Feel free to contact me.
 
 # 📝 Publications
 
+- Cheng Tang, Junzhi Ning, Min Cen, Pinxian Zeng, Yanhan Zhou, Xinyi Zeng, Wei Li, **Qiming Zhu**, Minghui Zhang, Nanqing Dong, Yuqiang Li, Wenwei Zhang, Yirong Chen, Ming Hu.
+  *SIVA-RL: Sensitivity–Invariance Visual Alignment for Multimodal Reinforcement Learning.*
+  The Fifteenth International Conference on Learning Representations (**ICLR 2027**). (**CCF-A**)🔗[[Paper]](https://arxiv.org/abs/2607.13931) 💻[[Github]](https://github.com/tchenglv520/SIVA-RL)
+
+
 - Jiasheng Zheng\*, Xin Zheng\*, Boxi Cao\*, Pengbo Wang, Zhengzhao Ma, **Qiming Zhu**, Jiazhen Jiang, Yaojie Lu†, Hongyu Lin†, Xianpei Han, Le Sun. 
   *ScaleBox: Enabling High-Fidelity and Scalable Code Verification for Large Language Models.*
   In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics: System Demonstrations (**ACL 2026 Demo**). 🔗[[Paper]](https://aclanthology.org/2026.acl-demo.30) 💻[[Github]](https://github.com/icip-cas/ScaleBox)
